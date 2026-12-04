@@ -1,7 +1,7 @@
 {
   "name": "hw-04",
   "version": "1.0.0",
-  "description": "",
+  "description": "Homework 4",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -9,7 +9,7 @@
     "format:check": "prettier --check ."
   },
   "keywords": [],
-  "author": "",
+  "author": "me",
   "license": "ISC",
   "devDependencies": {
     "prettier": "^3.10.1"
