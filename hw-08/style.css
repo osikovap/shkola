@@ -1,0 +1,168 @@
+:root {
+  --green: #69b99d;
+  --dark: #1f1534;
+  --gray: #7d7987;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 40px;
+  font-family: 'Open Sans', sans-serif;
+  color: var(--gray);
+  background-color: white;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 120px;
+}
+
+.logo {
+  color: var(--green);
+  font-family: 'Mulish', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+nav ul {
+  display: flex;
+  gap: 48px;
+}
+
+nav a {
+  color: var(--dark);
+  font-size: 18px;
+}
+
+nav .active {
+  font-weight: 700;
+}
+
+.hero {
+  min-height: 560px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-text,
+.hero-image {
+  width: 50%;
+}
+
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+h1 {
+  margin: 0 0 40px;
+  color: var(--dark);
+  font-family: 'Mulish', sans-serif;
+  font-size: 48px;
+  line-height: 56px;
+}
+
+h1 span {
+  color: var(--green);
+}
+
+.hero-text p {
+  max-width: 440px;
+  margin: 0 0 40px;
+  font-size: 14px;
+  line-height: 28px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 32px;
+  border-radius: 4px;
+  background-color: var(--green);
+  color: white;
+  font-weight: 700;
+}
+
+.button img {
+  width: 24px;
+  height: 24px;
+  filter: brightness(0) invert(1);
+}
+
+.hero-image {
+  height: 470px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+footer {
+  height: 80px;
+  text-align: center;
+  line-height: 80px;
+  color: black;
+  border-top: 1px solid #eeeeee;
+  font-size: 14px;
+}
+
+@media (max-width: 700px) {
+  body {
+    padding: 0 20px;
+  }
+
+  .header {
+    height: 100px;
+  }
+
+  nav ul {
+    gap: 16px;
+  }
+
+  nav a {
+    font-size: 14px;
+  }
+
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero-text,
+  .hero-image {
+    width: 100%;
+  }
+
+  .hero-text {
+    align-items: center;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 36px;
+    line-height: 44px;
+  }
+
+  .hero-image {
+    height: 350px;
+  }
+}
